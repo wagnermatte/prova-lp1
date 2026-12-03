@@ -1,0 +1,12 @@
+198;Levantador
+210;Levantador
+230;Levantador
+200;Central
+215;Central
+140;Líbero
+200;Líbero
+200;Líbero
+200;Levantador
+199;Ponteiro
+230;Central
+200;Levantador
